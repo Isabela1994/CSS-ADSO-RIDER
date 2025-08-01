@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <input type="checkbox" checked> <span>First option</span>
+    <input type="checkbox" checked> <span>Second option</span>
+    <input type="checkbox" checked> <span>Third option</span>
+
+    <input type="checkbox"> <span>F1rst option(indeterminated)</span>
+    <input type="checkbox"> <span>Second option</span>
+    <input type="checkbox"> <span>Third option</span>
+    <script>
+        const inputs = document.querySelectorAll("input");
+        input[0].indeterminate = true;
+    </script>
+
+    <h2> sumar dos numeros<h2>
+            <label>numero 2:
+                <input type="number" id="numero2">
+            </label>
+            <input type="number" id="numero1">
+            <br><br>
+            <button id="sumar">sumar</button>
+            <button id="restar">restar</button>
+            <button id="multiplicar">multiplicar</button>
+            <button id="dividir">dividir</button>
+            <p id="resultado"></p>
+
+            <script>
+                const input1 = document.querySelector('#numero1');
+                const input2 = document.querySelector('#numero2');
+                const boton = document.querySelector('#sumar');
+                const resultado = document.querySelector('#resultado');
+                const restar = document.querySelector('#restar')
+                const multiplicar = document.querySelector('#multiplicar')
+                const dividir = document.querySelector('#dividir')
+            
+                boton.addEventListener('click', () => {
+                    const valor1 = parseFloat(input1.value);
+                    const valor2 = parseFloat(input2.value);
+
+                    if (isNaN(valor1) || isNaN(valor2)) {
+                        resultado.textContent = 'por favor, ingresa ingresa dos numeros validos.';
+                    } else {
+                        resultado.textContent = 'resultado: ' + (valor1 + valor2);
+                    }
+                });
+                restar.addEventListener('click', () => {
+                    const valor1 = parseFloat(input1.value);
+                    const valor2 = parseFloat(input2.value);
+
+                    if (isNaN(valor1) || isNaN(valor2)) {
+                        resultado.textContent = 'por favor, ingresa ingresa dos numeros validos.';
+                    } else {
+                        resultado.textContent = 'resultado: ' + (valor1 - valor2);
+                    }
+                });
+                multiplicar.addEventListener('click', () => {
+                    const valor1 = parseFloat(input1.value);
+                    const valor2 = parseFloat(input2.value);
+
+                    if (isNaN(valor1) || isNaN(valor2)) {
+                        resultado.textContent = 'por favor, ingresa ingresa dos numeros validos.';
+                    } else {
+                        resultado.textContent = 'resultado: ' + (valor1 * valor2);
+                    }
+                });
+                dividir.addEventListener('click', () => {
+                    const valor1 = parseFloat(input1.value);
+                    const valor2 = parseFloat(input2.value);
+
+                    if (isNaN(valor1) || isNaN(valor2)) {
+                        resultado.textContent = 'por favor, ingresa ingresa dos numeros validos.';
+                    } else {
+                        resultado.textContent = 'resultado: ' + (valor1 / valor2);
+                    }
+                });
+            </script>
+
+            <button>Botom activado</button>
+            <button disabled>Botom desactivado</button>
+
+            <ul>
+                <li>opcion numero 1.</li>
+                <li>opcion numero 2.</li>
+                <li>opcion numero 3.</li>
+                <li>opcion numero 4.</li>
+                <li>opcion numero 5.</li>                                           
+            </ul>
+            <!--  <p>texto de la pagina</p>
+            <dialog>hello</dialog>
+            <script>
+                const dialog = document.querySelector("dialog");
+                dialog.showModal();
+
+            </script> -->
+           
+
+            <input type="text" placeholder="sugerencia de texto">
+            <input type="text" placeholder="sugerencia de texto">
+
+</body>
+
+</html>

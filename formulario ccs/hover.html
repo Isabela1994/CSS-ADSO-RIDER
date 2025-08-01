@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    body {
+        font-family: sans-serif;
+        background: #f0f0f0;
+        padding: 40px;
+    }
+
+    h2 {
+        margin-bottom: 10px;
+    }
+
+    .bloque {
+        background: #ffffff;
+        border: 2px;
+        padding: 20px;
+        border-radius: 10px;
+        margin-bottom: 40px;
+        width: 300px;
+    }
+
+    .bloque.focus input {
+        padding: 10px;
+        width: 100%;
+        border: 2px solid #ccc;
+        border-radius: 6px;
+        outline: none;
+    }
+
+    .bloque.focus input:focus {
+        border-color: blue;
+        background-color: #e6f0ff;
+    }
+
+    .bloque.focus-within:focus-within {
+        border-color: purple;
+        background-color: #f4e6ff;
+    }
+
+    .bloque.bloque.focus-within input {
+        padding: 10px;
+        width: 100px;
+        border: 2px solid #ccc;
+        border-radius: 6px;
+        outline: none;
+    }
+
+    .bloque.bloque.focus-visible input {
+        padding: 10px;
+        width: 100px;
+        border: 2px solid #ccc;
+        border-radius: 6px;
+        outline: none;
+    }
+    
+    .bloque.bloque.focus-visible input:focus-visible {
+        border-color: green;
+        background-color: #eaffea;
+        
+    }
+</style>
+<body>
+
+      <div class="bloque focus">
+        <h2>focus</h2>
+        <input type="text" placeholder="Haz click aqui, Porfis">
+      </div>
+
+      <div class="bloque focus-within">
+        <h2>focus-within</h2>
+        <input type="text" placeholder="foco de entrada del contenedor">
+      </div>
+
+      <div class="bloque focus-visible">
+        <h2>focus-visible</h2>
+        <input type="text" placeholder="Presiona tab para ver el foco visible">
+      </div>
+
+</body>
+</html>

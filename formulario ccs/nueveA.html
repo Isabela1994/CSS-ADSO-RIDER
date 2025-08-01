@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    html {
+        height: 100vh;
+    }
+
+    body {
+        margin: 0;
+        height: 100%;
+        background: black;
+        align-content: center;
+        display: block;
+    }
+
+    .container {
+        width: 300px;
+        min-height: 250px;
+        margin: auto;
+        background: indigo;
+        color: white;
+        padding: 2rem;
+        text-align: center;
+        align-content: end;
+        display: block;
+    }
+
+    .gris,
+    .rojo,
+    .verde,
+    .amarillo,
+    .azul {
+        position: absolute;
+        width: 130px;
+        height: 130px;
+    }
+    .amarillo {
+        background-color: yellow;
+        z-index: 0;
+        top: 5px;
+        left: 5px;
+    }
+    .rojo {
+        background-color: red;
+        z-index: 1;
+        top: 35px;
+        left: 35px;
+    }
+    .gris {
+        background-color: gray;
+        z-index: 2;
+        top: 70px;
+        left: 70px;
+    }
+    .verde {
+        background-color: green;
+        z-index: 3; 
+        top: 105px;
+        left: 105px;
+    }
+    .azul {
+        background-color: blue;
+        z-index: 2;
+        top: 100px;
+        left: 100px;
+    }
+
+</style>
+
+<body>
+    <div class="container">
+        Isabela Flor
+    </div>
+
+    <div class="rojo">
+        <div class="verde">
+        </div>
+    </div>
+    <div class="gris">
+    </div>
+    <div class="amarillo">
+    </div>
+    <div class="azul">
+    </div>
+
+    
+
+</body>
+</html>

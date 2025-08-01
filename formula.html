@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <from>
+        <label>solo letras:
+            <input type="text" pattern="[A-Za-z]+" title="solo letras permitidas" required>
+        </label><br>
+
+        <label>solo números:
+            <input type="text" pattern="\d+" title="solo números permitidos" required>
+        </label><br>
+
+        <label>Número con 5 dígitos:
+            <input type="text" pattern="\d{5}" title="debe contener exactamente 5 dígitos" required>
+        </label><br>
+
+        <label>Correo electronico:
+            <input type="email" pattern="[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,4}$" title="ingresa un correo valido" required>
+        </label><br>
+        
+    </from>
+    
+</body>
+</html>

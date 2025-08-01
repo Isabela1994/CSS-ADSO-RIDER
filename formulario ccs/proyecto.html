@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modelo ER - Runa Shimi</title>
+    <script type="module">
+        import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.esm.min.mjs';
+        mermaid.initialize({ startOnLoad: true });
+    </script>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            text-align: center;
+        }
+        .mermaid {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <h2>Modelo Entidad-Relación (MER)</h2>
+    <div class="mermaid">
+        graph TD;
+            Usuarios -->|Posee rol| Estudiante;
+            Usuarios -->|Posee rol| Educador;
+            Usuarios -->|Posee rol| Administrador;
+            Administrador -->|Gestiona| Educador;
+            Estudiante -->|Pertenece| Grupo_Estudio;
+            Grupo_Estudio -->|Es gestionado por| Educador;
+            Educador -->|Crea| Lecciones;
+            Lecciones -->|Contiene| Temas;
+            Temas -->|Relaciona| Diccionario;
+            Diccionario -->|Contiene| Palabra;
+            Diccionario -->|Organiza por| Abecedario;
+            Diccionario -->|Clasifica por| Categoria_Gramatical;
+            Lecciones -->|Asigna| Tareas;
+            Tareas -->|Evaluadas en| Calificaciones;
+            Estudiante -->|Recibe| Calificaciones;
+    </div>
+</body>
+</html>

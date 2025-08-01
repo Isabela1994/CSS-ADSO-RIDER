@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>beforeAfter1</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 30px;
+      padding: 40px;
+    }
+
+    .card {
+      background: white;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      position: relative;
+      width: 250px;
+      cursor: pointer;
+    }
+
+    .card::after {
+      content: attr(data-id);
+      position: absolute;
+      top: 10px;
+      right: 15px;
+      color: #999;
+      font-size: 14px;
+    }
+
+    .alerta::before {
+      content: "⚠️ ";
+    }
+
+    .alerta {
+      background-color: #fdecea;
+      color: #d32f2f;
+      padding: 5px 10px;
+      border-radius: 10px;
+      display: inline-block;
+      font-size: 14px;
+    }
+
+    .completada {
+      background-color: #e0f7e9;
+      color: #2e7d32;
+    }
+
+    .usuario {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-top: 10px;
+    }
+
+    .usuario img {
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+    }
+  </style>
+</head>
+<body>
+  <div class="card tarea" data-id="#1">
+    <h2>Tarea importante</h2>
+    <p class="alerta">Prioridad alta</p>
+  </div>
+
+  <div class="card perfil" data-id="#2">
+    <h2>Mi perfil</h2>
+    <div class="usuario">
+      <img src="https://randomuser.me/api/portraits/men/1.jpg" alt="Usuario">
+      <span>@usuario</span>
+    </div>
+  </div>
+
+  <script>
+    // Seleccionamos la tarjeta de tarea
+    const tarjetaTarea = document.querySelector('.tarea');
+    const alerta = tarjetaTarea.querySelector('.alerta');
+
+    tarjetaTarea.addEventListener('click', () => {
+      // Alternamos la clase y el texto
+      if (alerta.classList.contains('alerta')) {
+        alerta.classList.remove('alerta');
+        alerta.classList.add('completada');
+        alerta.textContent = 'Completada';
+      } else {
+        alerta.classList.remove('completada');
+        alerta.classList.add('alerta');
+        alerta.textContent = 'Prioridad alta';
+      }
+    });
+  </script>
+</body>
+</html>

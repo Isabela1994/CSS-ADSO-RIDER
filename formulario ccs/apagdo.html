@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Botón de Apagado/Encendido</title>
+    <style>
+        input {
+            padding: 3px;
+            margin: 5px;
+        }
+        input:first-of-type {
+            border: 2px solid blue;
+            border-radius: 5px;
+            height: 20px;
+            width: 100px;
+        }
+        input:nth-of-type(2n) {
+            border: thin dashed #000;
+            border-radius: 100px;
+            height: 1.5rem;
+        }
+        input:last-of-type {
+            border: none;
+            border-bottom: 2px solid #cfcfcf;
+            border-radius: 25px;
+            width: 30%;
+        }
+        div {
+            height: 125px;
+            width: 25%;
+            background: #2c2b2b;
+            transform: translate(-5px);
+            border-radius: 25px;
+            border-bottom: 2px solid rgb(150, 135, 135);
+        }
+        .box {
+            box-shadow: 0px 5px 10px 0px rgb(21, 21, 143);
+        }
+        .box2 {
+            box-shadow: inset 0px 5px;
+        }
+        input[type="checkbox"] {
+            height: 100px;
+            width: 100px;
+            -webkit-appearance: none;
+            position: relative;
+            border-radius: 50%;
+            border: 5px solid #ececec;
+            outline: none;
+            cursor: pointer;
+            background: #fff;
+            transition: background 0.3s;
+        }
+        input[type="checkbox"]:checked {
+            background: #4CAF50; /* Color verde cuando está encendido */
+        }
+    </style>
+</head>
+<body>
+    <h2>Botón de Apagado/Encendido</h2>
+    <input value="content"><br>
+    <input value="content"><br>
+    <input value="content"><br>
+    <div class="box"></div><br>
+    <label>
+        <input type="checkbox" id="toggleButton" />
+        <span id="status">Apagado</span>
+    </label>
+
+    <script>
+        const toggleButton = document.getElementById('toggleButton');
+        const statusText = document.getElementById('status');
+
+        toggleButton.addEventListener('change', () => {
+            statusText.textContent = toggleButton.checked ? 'Encendido' : 'Apagado';
+        });
+    </script>
+</body>
+</html>

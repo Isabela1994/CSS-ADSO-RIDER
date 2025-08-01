@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema Solar</title>
+    <style>
+        body {
+            background-color: black;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+        .solar-system {
+            position: relative;
+            width: 500px;
+            height: 500px;
+        }
+        .orbit {
+            position: absolute;
+            border: 1px dotted white;
+            border-radius: 50%;
+            width: 100%;
+            height: 100%;
+        }
+        .orbit:nth-child(2) { width: 80%; height: 80%; top: 10%; left: 10%; }
+        .orbit:nth-child(3) { width: 60%; height: 60%; top: 20%; left: 20%; }
+        .orbit:nth-child(4) { width: 40%; height: 40%; top: 30%; left: 30%; }
+        .orbit:nth-child(5) { width: 20%; height: 20%; top: 40%; left: 40%; }
+        .orbit:nth-child() { width: 20%; height: 20%; top: 40%; left: 40%; }
+        .planet {
+            position: absolute;
+            border-radius: 50%;
+        }
+        
+        .sun {
+            width: 50px;
+            height: 50px;
+            background-color: rgb(243, 163, 59);
+            position: absolute; /* Cambiado a absolute */
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            border-radius: 50%; /* Asegura que el sol sea circular */
+        }
+        .planet1
+         { width: 18px;
+            height: 18px; 
+            background-color: rgb(122, 118, 118); 
+            top: 36%; 
+            left: 50%;}
+            
+
+        .planet2 
+        { width: 22px; 
+            height: 22px; 
+            background-color: rgb(247, 250, 73); 
+            top: 60%; 
+            left: 17%; }
+
+        .planet3 
+        { width: 27px; 
+            height: 25px; 
+            background-color: blue; 
+            top: 100%; 
+            left: 95%; }
+            
+        .planet4 
+        { width: 30px; 
+            height: 30px; 
+            background-color: red; 
+            top:50%; 
+            left:235%; }
+
+        .planet5 
+        { width: 40px; 
+            height: 40px; 
+            background-color: brown; 
+            top: 80%; 
+            left: 85%; }
+    </style>
+</head>
+<body>
+    <div class="sun"></div>
+<div class="orbit orbit1">
+    <div class="planet planet1"></div>
+</div>
+<div class="orbit orbit2">
+    <div class="planet planet2"></div>
+</div>
+<div class="orbit orbit3">
+    <div class="planet planet3"></div>
+</div>
+<div class="orbit orbit4">
+    <div class="planet planet4"></div>
+</div>
+<div class="orbit orbit5">
+    <div class="planet planet5"></div>
+</div>
+
+</body>
+</html>

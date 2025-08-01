@@ -1,0 +1,77 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin-top: 100px;
+}
+
+h1 {
+  color: #3366ff;
+}
+
+.btn {
+  background-color: #007bff;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.contenedor {
+  margin-top: 30px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.animal {
+  width: 80px;
+  height: 80px;
+  background-color: lightgray;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 40px;
+}
+
+.contenedor .animal:first-child {
+  background-color: lightgreen;
+}
+input:checked + span{
+  color: green;
+}
+
+:indeterminate + span{
+  background: black;
+  color: white;
+  padding: 5px;
+}
+
+button:enabled{
+  background-color:green ;
+}
+
+ul li::marker{
+  content: "";
+  color:red;
+}
+
+dialog::backdrop{
+  background: linear-gradient(140deg, indigo, black);
+  opacity: 0.9;
+}
+
+input::placeholder{
+  background: darkred;
+  color: white;
+  padding: 5px;
+}
+
+input::file-selector-button{
+  background: indigo;
+  color: white;
+  padding: 0.5rem 1rem;
+  border: 2px solid black;
+}
